@@ -1,12 +1,12 @@
 package org.lessons;
 
-public class Cane extends AbstracAnimale implements ICorridore {
-    String nome;
-    String razza;
-    String colorePelo;
+public class Cane extends AbstractAnimale implements ICamminatore {
+    private String nome;
+    private String razza;
+    private String colorePelo;
 
-    public Cane(String taglia, String nome, String razza, String colorePelo) {
-        super(taglia);
+    public Cane(String nomeComune,double pesoKg, String nome, String razza, String colorePelo) {
+        super(nomeComune, pesoKg);
         this.nome = nome;
         this.razza = razza;
         this.colorePelo = colorePelo;
@@ -38,8 +38,18 @@ public class Cane extends AbstracAnimale implements ICorridore {
     }
 
     @Override
-    public void correre(){
-        System.out.println("Sto correndo");
+    public void cammina() {
+        System.out.println("Mi sto muovendo");
+    }
+
+    @Override
+    public void camminaPiano() {
+        System.out.println("Mi sto muovendo piano");
+    }
+
+    @Override
+    public void camminaVeloce() {
+        System.out.println("Mi sto muovendo veloce");
     }
 
     @Override

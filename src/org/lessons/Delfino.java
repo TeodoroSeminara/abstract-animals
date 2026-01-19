@@ -1,10 +1,10 @@
 package org.lessons;
 
-public class Delfino extends AbstracAnimale implements INuotatore {
-    String colore;
+public class Delfino extends AbstractAnimale implements INuotatore {
+    private String colore;
 
-    public Delfino(String taglia, String colore){
-        super(taglia);
+    public Delfino(String nomeComune,double pesoKg, String colore) {
+        super(nomeComune, pesoKg);
         this.colore = colore;
     }
 
@@ -17,17 +17,17 @@ public class Delfino extends AbstracAnimale implements INuotatore {
     }
 
     @Override
-    public void verso(){
+    public void verso() {
         System.out.println("click click iii");
     }
 
     @Override
-    public void mangia(){
+    public void mangia() {
         System.out.println("Mangio pesci");
     }
 
     @Override
-    public void nuota(){
+    public void nuota() {
         System.out.println("Sto nuotando");
     }
 }

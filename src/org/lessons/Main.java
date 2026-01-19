@@ -3,17 +3,19 @@ package org.lessons;
 public class Main {
     public static void main(String[] args) {
 
-        Cane cane = new Cane("Nico", "Grande", "Pitbull", "Nero e bianco");
-        Passerotto passerotto = new Passerotto("Piccola", "marrone", "piccolo");
-        Delfino delfino = new Delfino("Grande", "blu");
-        Aquila aquila = new Aquila("Media", "reale");
+        Cane cane = new Cane("Cane", 19, "Nico", "Pitbull", "Nero e bianco");
+        Passerotto passerotto = new Passerotto("Passero",0.1, "marrone", "piccolo");
+        Delfino delfino = new Delfino("Delfino", 180,"blu");
+        Aquila aquila = new Aquila("Aquiela",3.6, "reale");
 
         System.out.println("Cane");
         cane.dormi();
         cane.verso();
         cane.mangia();
-        cane.correre();
-        faiCorrere(cane);
+        cane.cammina();
+        cane.camminaPiano();
+        cane.camminaVeloce();
+        faiMuovere(cane);
 
         System.out.println("Delfino");
         delfino.dormi();
@@ -46,8 +48,8 @@ public class Main {
         animale.nuota();
     }
 
-    public static void faiCorrere(ICorridore animale) {
-        animale.correre();
+    public static void faiMuovere(ICamminatore animale) {
+        animale.cammina();
     }
 }
 

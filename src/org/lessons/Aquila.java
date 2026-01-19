@@ -1,11 +1,11 @@
 package org.lessons;
 
-public class Aquila extends AbstracAnimale implements IVolante{
-    String specie;
+public class Aquila extends AbstractAnimale implements IVolante {
+    private String specie;
 
 
-    public Aquila(String taglia, String specie){
-        super(taglia);
+    public Aquila(String nomeComune,double pesoKg, String specie) {
+        super(nomeComune, pesoKg);
         this.specie = specie;
     }
 
@@ -18,16 +18,17 @@ public class Aquila extends AbstracAnimale implements IVolante{
     }
 
     @Override
-    public void verso(){
+    public void verso() {
         System.out.println("kiii-eee");
     }
 
     @Override
-    public void mangia(){
+    public void mangia() {
         System.out.println("Mangio pesce e altri volatili");
     }
 
-    public void vola(){
+    @Override
+    public void vola() {
         System.out.println("Sto volando");
     }
 }

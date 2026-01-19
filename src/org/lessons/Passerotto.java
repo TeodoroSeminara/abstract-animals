@@ -1,11 +1,11 @@
 package org.lessons;
 
-public class Passerotto extends AbstracAnimale implements IVolante {
-    String colorePiumaggio;
-    String becco;
+public class Passerotto extends AbstractAnimale implements IVolante {
+    private String colorePiumaggio;
+    private String becco;
 
-    public Passerotto(String taglia, String colorePiumaggio,String becco){
-        super(taglia);
+    public Passerotto(String nomeComune,double pesoKg, String colorePiumaggio, String becco) {
+        super(nomeComune, pesoKg);
         this.colorePiumaggio = colorePiumaggio;
         this.becco = becco;
 
@@ -29,18 +29,18 @@ public class Passerotto extends AbstracAnimale implements IVolante {
 
 
     @Override
-    public void verso(){
+    public void verso() {
         System.out.println("Cip cip ciop");
     }
 
     @Override
-    public void mangia(){
+    public void mangia() {
         System.out.println("Mangio insetti");
     }
 
 
     @Override
-    public void vola(){
+    public void vola() {
         System.out.println("Sto volando");
     }
 }
