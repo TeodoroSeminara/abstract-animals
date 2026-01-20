@@ -4,8 +4,8 @@ public class Aquila extends AbstractAnimale implements IVolante {
     private String specie;
 
 
-    public Aquila(String nomeComune,double pesoKg, String specie) {
-        super(nomeComune, pesoKg);
+    public Aquila(String nomeComune,double peso, String specie) {
+        super(nomeComune, peso);
         this.specie = specie;
     }
 

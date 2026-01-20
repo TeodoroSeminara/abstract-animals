@@ -3,8 +3,8 @@ package org.lessons;
 public class Delfino extends AbstractAnimale implements INuotatore {
     private String colore;
 
-    public Delfino(String nomeComune,double pesoKg, String colore) {
-        super(nomeComune, pesoKg);
+    public Delfino(String nomeComune,double peso, String colore) {
+        super(nomeComune, peso);
         this.colore = colore;
     }
 

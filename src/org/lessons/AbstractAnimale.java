@@ -2,11 +2,11 @@ package org.lessons;
 
 public abstract class AbstractAnimale {
     private String nomeComune;
-    private double pesoKg;
+    private double peso;
 
-    public AbstractAnimale(String nomeComune, double pesoKg) {
+    public AbstractAnimale(String nomeComune, double peso) {
         this.nomeComune = nomeComune;
-        this.pesoKg = pesoKg;
+        this.peso = peso;
     }
 
     public String getNomeComune() {
@@ -17,12 +17,12 @@ public abstract class AbstractAnimale {
         this.nomeComune = nomeComune;
     }
 
-    public double getPesoKg() {
-        return pesoKg;
+    public double getPeso() {
+        return peso;
     }
 
-    public void setPesoKg(double pesoKg) {
-        this.pesoKg = pesoKg;
+    public void setPeso(double peso) {
+        this.peso = peso;
     }
 
     public void dormi() {

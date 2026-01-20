@@ -5,8 +5,8 @@ public class Cane extends AbstractAnimale implements ICamminatore {
     private String razza;
     private String colorePelo;
 
-    public Cane(String nomeComune,double pesoKg, String nome, String razza, String colorePelo) {
-        super(nomeComune, pesoKg);
+    public Cane(String nomeComune,double peso, String nome, String razza, String colorePelo) {
+        super(nomeComune, peso);
         this.nome = nome;
         this.razza = razza;
         this.colorePelo = colorePelo;

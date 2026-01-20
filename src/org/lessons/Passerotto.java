@@ -4,8 +4,8 @@ public class Passerotto extends AbstractAnimale implements IVolante {
     private String colorePiumaggio;
     private String becco;
 
-    public Passerotto(String nomeComune,double pesoKg, String colorePiumaggio, String becco) {
-        super(nomeComune, pesoKg);
+    public Passerotto(String nomeComune,double peso, String colorePiumaggio, String becco) {
+        super(nomeComune, peso);
         this.colorePiumaggio = colorePiumaggio;
         this.becco = becco;
 
